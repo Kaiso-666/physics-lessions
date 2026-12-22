@@ -16,6 +16,11 @@ Password-protected static lecture archive.
 - No plaintext lecture list, video IDs, titles or metadata are stored in this repository.
 - Playback happens on YouTube via the embedded player or external link. No video files are
   hosted here; thumbnails are hotlinked from `i.ytimg.com`.
+- **Origin-locked:** the script only runs when served over HTTPS from the official GitHub Pages
+  address and while online. Saved/offline copies, local mirrors, downloaded pages and edited
+  copies wipe themselves on load and refuse to unlock.
+- Rendered cards contain no `href` video URLs: "Watch here" and "YouTube" are script-only buttons,
+  so an offline DOM snapshot has no clickable lecture links to follow.
 
 ## Files
 
