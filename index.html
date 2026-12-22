@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src https://i.ytimg.com data:; frame-src https://www.youtube-nocookie.com; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>PRERNA STUDY CLASSES — TARGET 2028 BATCH</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+<main id="login-view" class="login-view">
+  <div class="login-card">
+    <div class="brand"><i></i> PRERNA STUDY CLASSES</div>
+    <h1>Private <em>Archive</em></h1>
+    <p class="login-sub">TARGET 2028 Batch · Physics lectures. Enter the shared password to unlock the lecture library.</p>
+    <form id="login-form" novalidate>
+      <label for="password">Password</label>
+      <div class="pw-wrap">
+        <input id="password" name="password" type="password" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Enter password" aria-describedby="login-error">
+        <button type="button" id="show-pw" aria-label="Show password" aria-pressed="false" title="Show password">👁</button>
+      </div>
+      <p id="login-error" class="login-error" role="alert" aria-live="assertive"></p>
+      <button type="submit" id="unlock" class="unlock-btn"><span class="btn-label">Unlock archive</span></button>
+    </form>
+    <p class="login-foot">Authorised students only. Content is encrypted and cannot be accessed without the password.</p>
+  </div>
+</main>
+
+<div id="app-view" hidden>
+<header class="hero">
+  <div class="wrap">
+    <div class="brand"><i></i> PRERNA STUDY CLASSES</div>
+    <h1>TARGET 2028 <em>Batch</em></h1>
+    <p class="lede"><strong><span id="stat-count">—</span> recorded Physics lectures</strong> by SHOBHA TRIPATHI — every class from the batch, sorted and searchable, one click to watch on YouTube.</p>
+    <div class="stats" aria-label="Batch summary">
+      <div class="stat"><b id="stat-count2">—</b><span>Lectures</span></div>
+      <div class="stat"><b id="stat-hours">—</b><span>Hours of class</span></div>
+      <div class="stat"><b>Physics</b><span>Subject</span></div>
+      <div class="stat"><b id="stat-range">—</b><span>Class dates</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="toolbar" role="search">
+  <div class="wrap toolbar-in">
+    <label class="search" for="q">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
+      <input id="q" type="search" placeholder="Search lectures — e.g. WEP 61, numerical, L8…" autocomplete="off" spellcheck="false" aria-label="Search lectures">
+      <kbd>/</kbd>
+      <button class="clear" type="button" aria-label="Clear search" title="Clear search">×</button>
+    </label>
+    <label class="sort" for="sort">Sort
+      <select id="sort">
+        <option value="new">Newest first</option>
+        <option value="old">Oldest first</option>
+        <option value="long">Longest first</option>
+        <option value="short">Shortest first</option>
+        <option value="az">Title A–Z</option>
+      </select>
+    </label>
+    <div class="count" id="count" role="status" aria-live="polite"></div>
+  </div>
+</div>
+
+<main class="wrap" id="lectures">
+  <div class="grid" id="grid"></div>
+  <div class="empty" id="empty">
+    <b>No lectures match that search.</b>
+    Try a lecture number like “WEP 61” or a keyword like “numerical”.
+    <br><button type="button" id="reset">Show all lectures</button>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>PRERNA STUDY CLASSES · TARGET 2028 BATCH · Physics · Private lecture archive.</div>
+    <div>Playback happens on YouTube. Unauthorised copying or redistribution is not permitted.</div>
+  </div>
+</footer>
+
+<dialog id="player" aria-labelledby="ptitle">
+  <div class="modal">
+    <div class="modal-head">
+      <div>
+        <h3 id="ptitle"></h3>
+        <p id="pmeta"></p>
+      </div>
+      <button class="close" type="button" aria-label="Close player" id="pclose">×</button>
+    </div>
+    <div class="frame" id="pframe"></div>
+    <div class="modal-foot">
+      <a class="btn primary" id="pyt" target="_blank" rel="noopener noreferrer">Open on YouTube ↗</a>
+      <button class="btn" type="button" id="pcopy">Copy link</button>
+      <span id="pcopy-msg" role="status"></span>
+    </div>
+  </div>
+</dialog>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
